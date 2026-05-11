@@ -1,0 +1,24 @@
+# config.example.yaml — Copy to config.yaml and fill in your values.
+# config.yaml is gitignored (personal data stays local).
+
+dashboard:
+  title: "Claude OS"
+  subtitle: "My Workspace Dashboard"
+
+author:
+  name: "Your Name"
+
+paths:
+  # Root of your Quartz/static-site repo
+  work_log: "~/work-log"
+  # Output path for dashboard.html, relative to work_log
+  output: "quartz/static/dashboard.html"
+
+# Optional: add descriptions for your own MCP servers so they appear
+# in the dashboard's MCP panel with a human-readable purpose string.
+# Entries here are MERGED with auto-detected MCP servers from settings.json.
+# mcps:
+#   - id: "my-custom-mcp"
+#     description: "What this MCP server does"
+#   - id: "another-mcp"
+#     description: "Another custom server"

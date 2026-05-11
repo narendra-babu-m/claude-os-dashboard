@@ -1,0 +1,24 @@
+.DS_Store
+*.log
+__pycache__/
+*.pyc
+
+# Personal config — copy config.example.yaml → config.yaml to get started
+config.yaml
+
+# Personal content (goals, contacts, notes)
+content/people.md
+content/goals.md
+knowledge/
+
+# Memory files — generated locally, never commit
+memory/sessions/
+memory/prompt-diary/
+memory/MEMORY.md
+memory/STATUS.md
+
+# Claude Code project settings (has personal MCP paths)
+.claude/settings.json
+
+# Security scan output
+.deepsec/
